@@ -1,0 +1,33 @@
+{
+    "companies": [
+        {"name": "NVIDIA", "ticker": "NVDA"},
+        {"name": "Microsoft", "ticker": "MSFT"},
+        {"name": "Google", "ticker": "GOOGL"},
+        {"name": "Meta", "ticker": "META"},
+        {"name": "OpenAI/Microsoft", "ticker": "MSFT"},
+        {"name": "Amazon", "ticker": "AMZN"}
+    ],
+    "event_types": [
+        "product_launch",
+        "earnings_report",
+        "partnership",
+        "acquisition",
+        "ceo_change",
+        "funding_round",
+        "regulatory_news",
+        "technical_breakthrough"
+    ],
+    "analysis_window": {
+        "days_before": 5,
+        "days_after": 20
+    },
+    "api_keys": {
+        "anthropic_api_key": "",
+        "newsapi_key": ""
+    },
+    "llm_settings": {
+        "model": "claude-sonnet-4-20250514",
+        "temperature": 0.1,
+        "max_tokens": 2000
+    }
+}

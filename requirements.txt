@@ -1,0 +1,30 @@
+# AI Stock Analyzer Dependencies
+
+# Stock data
+yfinance>=0.2.36
+
+# LLM and LangChain
+langchain>=0.1.0
+langchain-anthropic>=0.1.0
+langchain-community>=0.0.20
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.18.0
+
+# Web Dashboard
+streamlit>=1.30.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Date handling
+python-dateutil>=2.8.0
